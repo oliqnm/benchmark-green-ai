@@ -1,0 +1,9 @@
+Modèle,Famille,Précision (%),Entraînement (s),Énergie entraînement (J),Énergie / 1000 prédictions (mJ),Taille (Ko),Écart-type précision
+Cloud - SVM RBF,Cloud,98.222,0.026,0.383,477.81,378.83,0.483
+Cloud - MLP (256-128),Cloud,97.704,0.869,13.032,48.098,1598.833,0.406
+Edge - MLP (32),Edge,97.481,0.427,6.407,13.904,88.531,0.712
+Cloud - Gradient Boosting (200 it.),Cloud,97.296,1.635,24.531,929.343,2537.946,0.985
+Cloud - Random Forest (300 arbres),Cloud,97.222,0.551,8.259,618.314,13389.387,0.434
+Edge - Régression logistique,Edge,96.815,0.016,0.233,8.597,7.714,0.822
+Edge - Random Forest (20 arbres),Edge,96.0,0.037,0.556,46.024,801.528,0.426
+Edge - Arbre de décision (prof. 10),Edge,84.222,0.01,0.146,2.68,31.865,0.422
